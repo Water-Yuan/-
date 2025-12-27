@@ -1,0 +1,5 @@
+{
+  "name": "LinguaBridge Translator & Quiz",
+  "description": "A dual-purpose language learning tool. Translate between Chinese and English, export your vocabulary history to CSV, and import it back to test your knowledge in a dedicated quiz mode.",
+  "requestFramePermissions": []
+}
